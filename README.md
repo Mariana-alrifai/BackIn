@@ -1,17 +1,30 @@
-# backin
+# BackIn
 
-A new Flutter project.
+**CSCI410 Mobile Application – Project 1**
+By Mariana Alrifai (individual project)
 
-## Getting Started
+BackIn is a Flutter app that helps people whose account was hacked.
+The user answers a few questions, and the app:
 
-This project is a starting point for a Flutter application.
+- calculates the chance of getting the account back and the estimated time
+- shows the recovery steps for WhatsApp, Instagram or Gmail
+- checks how long a hacker would need to crack the new password
 
-A few resources to get you started if this is your first Flutter project:
+## Pages
+1. **What happened?** – welcome message and questions (drop-downs, radio buttons, checkboxes)
+2. **Recovery plan** – recovery chance (%), estimated time and the steps to follow
+3. **Password check** – calculates the password crack time
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Files (lib folder)
+- `main.dart` – starts the app, colours and reusable widgets
+- `what_happened_page.dart` – page 1
+- `recovery_plan_page.dart` – page 2
+- `password_page.dart` – page 3
+- `recovery_calculator.dart` – calculation 1 and the steps
+- `password_calculator.dart` – calculation 2
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to run
+flutter pub get
+flutter run
+
+The app has no database: nothing is saved.
